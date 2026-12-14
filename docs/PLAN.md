@@ -183,4 +183,14 @@ museums in the roundtable; the registry is at 39 entries. Live suite passed
 18/18 in a single run.
 Next: remaining SingStat/PUB tables or another agency's tabular set. One
 live verification per new ID, 4s apart, inside the 3/10s cap. Run
+
+## Iteration 27 checkpoint
+
+Iteration 26 migrated the repo to azg-dev/sg-gov-mcp (old azjhf-dev
+credential unrecoverable) and added PUB NEWater sold and SingStat water
+sales; the registry is at 41 entries. Live suite passed 18/18 in a single
+run. Commits are authored as azg-dev <azg-dev@users.noreply.github.com>.
+Next: remaining SingStat/PUB tables or another agency's tabular set. One
+live verification per new ID, 4s apart, inside the 3/10s cap. Run
+test:live exactly once.
 test:live exactly once.
