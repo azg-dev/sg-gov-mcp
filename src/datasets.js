@@ -57,7 +57,9 @@ const FEATURED_DATASETS = [
   { dataset_id: 'd_a22337386e9598a83026564c73d2881d', title: 'Hospital Admissions By Sector, Annual', agency: 'MOH', cadence: 'annual', verified: '2026-12-12', notes: 'Columns: year, level_1, level_2, value. 240 rows at verification.' },
   { dataset_id: 'd_24fa9e24034a569315a9aa8b68a82c97', title: 'Number of Museums in Roundtable', agency: 'MCCY', cadence: 'annual', verified: '2026-12-12', notes: 'Columns: year, category, museums. 49 rows at verification.' },
   { dataset_id: 'd_2eceeb792a0fca1caa74304d47b46060', title: 'Volume of NEWater sold, Annual', agency: 'PUB', cadence: 'annual', verified: '2026-12-13', notes: 'Columns: year, sale_of_newater. 19 rows at verification.' },
-  { dataset_id: 'd_9db4902c7a47357441dac7d2806032a5', title: 'Water Sales, Annual', agency: 'SINGSTAT', cadence: 'annual', verified: '2026-12-13', notes: 'Wide table: DataSeries plus one column per year. 5 rows at verification.' }
+  { dataset_id: 'd_9db4902c7a47357441dac7d2806032a5', title: 'Water Sales, Annual', agency: 'SINGSTAT', cadence: 'annual', verified: '2026-12-13', notes: 'Wide table: DataSeries plus one column per year. 5 rows at verification.' },
+  { dataset_id: 'd_f979ebe9adca8ac412a60d3f59b40f98', title: 'Water Prices, Annual', agency: 'SINGSTAT', cadence: 'annual', verified: '2026-12-15', notes: 'Wide table: DataSeries plus one column per year. 26 rows at verification.' },
+  { dataset_id: 'd_b1ac3356e23ecad918854bbfa3627952', title: 'Hospital Admissions, Public Sector Outpatient Attendances And Day Surgeries, Monthly', agency: 'SINGSTAT', cadence: 'monthly', verified: '2026-12-15', notes: 'Wide table: DataSeries plus one column per month (e.g. 2005Dec). 14 rows at verification.' }
 ];
 const DATASET_SOURCE = {
   host:'data.gov.sg', quotaGroup:'data.gov.sg:datastore', bucket:{capacity:3,windowMs:10000}, ttlMs:300000,
