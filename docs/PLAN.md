@@ -202,4 +202,13 @@ Live suite passed 18/18 in a single run.
 Next: remaining SingStat/PUB tables or another agency's tabular set. One
 live verification per new ID, 4s apart, inside the 3/10s cap. Run
 test:live exactly once.
+
+## Iteration 29 checkpoint
+
+Iteration 28 added PUB potable water tariff (sales volumes) and the current
+industrial water tariff schedule; the registry is at 45 entries. Live suite
+passed 18/18 in a single run.
+Next: remaining SingStat/PUB tables or another agency's tabular set. One
+live verification per new ID, 4s apart, inside the 3/10s cap. Run
+test:live exactly once.
 test:live exactly once.
