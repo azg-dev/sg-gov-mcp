@@ -211,4 +211,13 @@ passed 18/18 in a single run.
 Next: remaining SingStat/PUB tables or another agency's tabular set. One
 live verification per new ID, 4s apart, inside the 3/10s cap. Run
 test:live exactly once.
+
+## Iteration 30 checkpoint
+
+Iteration 29 added NEA historical 24-hr PSI (109k rows, hourly) and the
+SingStat annual electricity generation/consumption table; the registry is
+at 47 entries. Live suite passed 18/18 in a single run.
+Next: remaining SingStat/PUB/EMA tables (e.g. EMA fuel mix) or another
+agency's tabular set. One live verification per new ID, 4s apart, inside
+the 3/10s cap. Run test:live exactly once.
 test:live exactly once.
