@@ -220,4 +220,11 @@ at 47 entries. Live suite passed 18/18 in a single run.
 Next: remaining SingStat/PUB/EMA tables (e.g. EMA fuel mix) or another
 agency's tabular set. One live verification per new ID, 4s apart, inside
 the 3/10s cap. Run test:live exactly once.
-test:live exactly once.
+
+## Iteration 31 checkpoint
+
+Iteration 30 added EMA historical fuel mix and SingStat monthly electricity
+generation (49 registry entries). Offline: 62/62. Live smoke suite: 16/18;
+SingStat search and traffic images did not pass in the single run. See
+ITERATION-30.md. Next: consider another tabular topic and keep one bounded
+verification per ID, paced 4s apart. Run the live suite once.

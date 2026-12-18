@@ -63,7 +63,9 @@ const FEATURED_DATASETS = [
   { dataset_id: 'd_115300b30ad253b0b38b5ecf24ef901f', title: 'Potable Water Tariff', agency: 'PUB', cadence: 'annual', verified: '2026-12-16', notes: 'Columns: year, category, sales_of_potable_water. 28 rows at verification.' },
   { dataset_id: 'd_bab2ba9ae53292abd526f4476bfa4de5', title: 'Industrial Water Tariff', agency: 'PUB', cadence: 'current', verified: '2026-12-16', notes: 'Columns: tariff_category, consumption_block, tariff_before_gst, tariff_after_gst, wbf_before_gst, wbf_after_gst. 1 row at verification (current schedule).' },
   { dataset_id: 'd_b4cf557f8750260d229c49fd768e11ed', title: 'Historical 24-hr PSI', agency: 'NEA', cadence: 'hourly', verified: '2026-12-17', notes: 'Columns: 24hr_psi, north, south, east, west, central. 109584 rows at verification; use filters and small limits.' },
-  { dataset_id: 'd_3745e3aa98ff3c4bcfcb8e1f6dffef42', title: 'Electricity Generation And Consumption, Annual', agency: 'SINGSTAT', cadence: 'annual', verified: '2026-12-17', notes: 'Wide table: DataSeries plus one column per year. 18 rows at verification.' }
+  { dataset_id: 'd_3745e3aa98ff3c4bcfcb8e1f6dffef42', title: 'Electricity Generation And Consumption, Annual', agency: 'SINGSTAT', cadence: 'annual', verified: '2026-12-17', notes: 'Wide table: DataSeries plus one column per year. 18 rows at verification.' },
+  { dataset_id: 'd_dec34f3ed7daeb6429c8d8b7c36852d2', title: 'Annual Fuel Mix for Electricity Generation by Energy Products, 2005 to Jun 2021', agency: 'EMA', cadence: 'historical', verified: '2026-12-18', notes: '68 rows at verification. 2021 is partial (through June); Others includes solar from 2016.' },
+  { dataset_id: 'd_ae4afbaf5bc96bde19d8ce85810ab9f4', title: 'Electricity Generation, Monthly', agency: 'SINGSTAT', cadence: 'monthly', verified: '2026-12-18', notes: 'One wide row; select only needed months via fields (e.g. DataSeries, 2026Aug).' }
 ];
 const DATASET_SOURCE = {
   host:'data.gov.sg', quotaGroup:'data.gov.sg:datastore', bucket:{capacity:3,windowMs:10000}, ttlMs:300000,
