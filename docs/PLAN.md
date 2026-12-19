@@ -228,3 +228,11 @@ generation (49 registry entries). Offline: 62/62. Live smoke suite: 16/18;
 SingStat search and traffic images did not pass in the single run. See
 ITERATION-30.md. Next: consider another tabular topic and keep one bounded
 verification per ID, paced 4s apart. Run the live suite once.
+
+## Iteration 32 checkpoint
+
+Iteration 31 added two historical EMA solar tables (51 registry entries).
+Offline: 62/62. Live smoke suite: 18/18, including the two checks that
+failed in iteration 30. Next: broaden coverage with two tabular datasets.
+Verify each once with limit=1, paced 4 seconds apart, then run the smoke
+suite once. Do not use this to probe rate limits.
