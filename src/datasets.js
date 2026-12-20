@@ -67,7 +67,9 @@ const FEATURED_DATASETS = [
   { dataset_id: 'd_dec34f3ed7daeb6429c8d8b7c36852d2', title: 'Annual Fuel Mix for Electricity Generation by Energy Products, 2005 to Jun 2021', agency: 'EMA', cadence: 'historical', verified: '2026-12-18', notes: '68 rows at verification. 2021 is partial (through June); Others includes solar from 2016.' },
   { dataset_id: 'd_ae4afbaf5bc96bde19d8ce85810ab9f4', title: 'Electricity Generation, Monthly', agency: 'SINGSTAT', cadence: 'monthly', verified: '2026-12-18', notes: 'One wide row; select only needed months via fields (e.g. DataSeries, 2026Aug).' },
   { dataset_id: 'd_51adcf3cc50e30e25ad68c951743db69', title: 'Installed Capacity of Grid-Connected Solar Photovoltaic (PV) Systems by User Type', agency: 'EMA', cadence: 'historical', verified: '2026-12-19', notes: '56 rows. Capacity in MWp and MWac by user type and residential status. 2021 is Q1 only.' },
-  { dataset_id: 'd_bd07e511d63f472011c53142ff63e851', title: 'Number of Grid-Connected Solar PV Installations by User Type', agency: 'EMA', cadence: 'historical', verified: '2026-12-19', notes: '56 rows. Installation counts by user type and residential status. 2021 is Q1 only.' }
+  { dataset_id: 'd_bd07e511d63f472011c53142ff63e851', title: 'Number of Grid-Connected Solar PV Installations by User Type', agency: 'EMA', cadence: 'historical', verified: '2026-12-19', notes: '56 rows. Installation counts by user type and residential status. 2021 is Q1 only.' },
+  { dataset_id: 'd_66ad6d9200e5223a4773df8a615f0c5f', title: 'Household Access To Internet By Household Composition, Annual', agency: 'SINGSTAT', cadence: 'annual', verified: '2026-12-20', notes: 'IMDA source. Three data series, 2017 to 2024 at verification; project year columns as needed.' },
+  { dataset_id: 'd_b49fbd986657ef23b60e905c5f039e88', title: 'Residential Wired Broadband Subscriptions, Annual', agency: 'SINGSTAT', cadence: 'annual', verified: '2026-12-20', notes: 'IMDA source. One series, 2011 to 2025 at verification; counts subscriptions, not households.' }
 ];
 const DATASET_SOURCE = {
   host:'data.gov.sg', quotaGroup:'data.gov.sg:datastore', bucket:{capacity:3,windowMs:10000}, ttlMs:300000,

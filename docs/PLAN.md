@@ -236,3 +236,10 @@ Offline: 62/62. Live smoke suite: 18/18, including the two checks that
 failed in iteration 30. Next: broaden coverage with two tabular datasets.
 Verify each once with limit=1, paced 4 seconds apart, then run the smoke
 suite once. Do not use this to probe rate limits.
+
+## Iteration 33 checkpoint
+
+Iteration 32 added two IMDA-sourced SingStat connectivity tables
+(53 registry entries, 25 tools). Offline: 62/62; live: 18/18. Next:
+choose two more tabular datasets from official sources. Verify each once
+with limit=1, paced 4 seconds apart, then run the smoke suite once.
