@@ -243,3 +243,12 @@ Iteration 32 added two IMDA-sourced SingStat connectivity tables
 (53 registry entries, 25 tools). Offline: 62/62; live: 18/18. Next:
 choose two more tabular datasets from official sources. Verify each once
 with limit=1, paced 4 seconds apart, then run the smoke suite once.
+
+## Iteration 34 checkpoint
+
+Iteration 33 added NLB library reach, collections and loans (via SingStat)
+and MCCY ticketed performing-arts attendance (55 entries, 25 tools).
+Offline: 62/62; live: 18/18 (OneMap live calls skipped). Next: choose two
+more official tabular datasets, check for overlap with the registry, and
+verify each once at limit=1 with at least four seconds between calls.
+Keep the smoke suite to one run and the existing quota budgets unchanged.
