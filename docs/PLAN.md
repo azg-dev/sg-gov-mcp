@@ -252,3 +252,12 @@ Offline: 62/62; live: 18/18 (OneMap live calls skipped). Next: choose two
 more official tabular datasets, check for overlap with the registry, and
 verify each once at limit=1 with at least four seconds between calls.
 Keep the smoke suite to one run and the existing quota budgets unchanged.
+
+## Iteration 35 checkpoint
+
+Iteration 34 added NParks-sourced SingStat series for legally protected land
+and forest cover including mangroves (57 registry entries, 25 tools).
+Offline: 62/62; smoke: 18/18 (OneMap live calls skipped). Next: choose two
+non-duplicate official tabular datasets from another topic. Verify each
+once at limit=1 at least four seconds apart. Keep all quota budgets unchanged
+and run each test suite once.
