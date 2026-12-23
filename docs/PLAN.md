@@ -261,3 +261,11 @@ Offline: 62/62; smoke: 18/18 (OneMap live calls skipped). Next: choose two
 non-duplicate official tabular datasets from another topic. Verify each
 once at limit=1 at least four seconds apart. Keep all quota budgets unchanged
 and run each test suite once.
+
+## Iteration 36 checkpoint
+
+Iteration 35 added Sport Singapore facility usage and regular sport and
+exercise participation by sex (59 registry entries, 25 tools). Offline:
+62/62; smoke: 18/18 (OneMap live calls skipped). Next: consider two official
+non-duplicate tables from another topic. Check each once at limit=1, at
+least four seconds apart. Keep quota budgets and one run per suite.
