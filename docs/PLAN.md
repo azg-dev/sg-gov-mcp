@@ -269,3 +269,11 @@ exercise participation by sex (59 registry entries, 25 tools). Offline:
 62/62; smoke: 18/18 (OneMap live calls skipped). Next: consider two official
 non-duplicate tables from another topic. Check each once at limit=1, at
 least four seconds apart. Keep quota budgets and one run per suite.
+
+## Iteration 37 checkpoint
+
+Iteration 36 added MSE/NEA waste management and overall recycling rates and
+NEA historical domestic disposal (61 registry entries, 25 tools). Offline:
+62/62; smoke: 18/18 (OneMap live calls skipped). Next: add two official
+non-duplicate datasets from another topic. Verify each once at limit=1,
+at least four seconds apart. Keep quota budgets and one run per suite.
