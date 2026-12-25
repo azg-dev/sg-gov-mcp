@@ -277,3 +277,11 @@ NEA historical domestic disposal (61 registry entries, 25 tools). Offline:
 62/62; smoke: 18/18 (OneMap live calls skipped). Next: add two official
 non-duplicate datasets from another topic. Verify each once at limit=1,
 at least four seconds apart. Keep quota budgets and one run per suite.
+
+## Iteration 38 checkpoint
+
+Iteration 37 added SingStat services exports and imports by major trading
+partner and services category (63 registry entries, 25 tools). Offline:
+62/62; smoke: 18/18 (OneMap live calls skipped). Next: add two official
+non-duplicate tabular datasets from a new topic. Verify each once at limit=1,
+at least four seconds apart. Keep the quota budgets and run each suite once.
