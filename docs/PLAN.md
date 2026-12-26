@@ -285,3 +285,11 @@ partner and services category (63 registry entries, 25 tools). Offline:
 62/62; smoke: 18/18 (OneMap live calls skipped). Next: add two official
 non-duplicate tabular datasets from a new topic. Verify each once at limit=1,
 at least four seconds apart. Keep the quota budgets and run each suite once.
+
+## Iteration 39 checkpoint
+
+Iteration 38 added CAAS-sourced SingStat tables for air passenger arrivals
+and air cargo discharged (65 registry entries, 25 tools). Offline: 62/62;
+smoke: 18/18 (OneMap live calls skipped). Next: add two non-duplicate official
+tabular datasets from another topic, check each once at limit=1 at least four
+seconds apart, and run each suite once without changing quota budgets.

@@ -4,10 +4,10 @@ A dependency-free Node MCP stdio server for Singapore government open data.
 One interface across agencies. The public data tools work without API keys;
 OneMap tools require a token.
 
-## Status: iteration 37 (2026-12-25)
+## Status: iteration 38 (2026-12-26)
 
 25 tools: 15 real-time feeds (v2 + legacy v1), 3 general tabular dataset
-tools (rows, schema, curated registry of 63 datasets), 3 SingStat
+tools (rows, schema, curated registry of 65 datasets), 3 SingStat
 statistical-table tools, 2 OneMap geocoding/reference tools (token via
 `ONEMAP_TOKEN`), 2 diagnostics.
 The server is a prototype, not a hosted or production-hardened service.
@@ -21,7 +21,7 @@ The server is a prototype, not a hosted or production-hardened service.
 - Cache bounded at 256 entries. Concurrent identical fetches share one request.
 - Auth tokens come from environment variables, never files, logs or commits.
 - No boundary probing, quota bypasses, proxy rotation or automatic page crawling.
-- 62 offline tests and 18 live MCP smoke checks (18/18 on 2026-12-25; see [iteration 37](docs/ITERATION-37.md)). Repo moved to https://github.com/azg-dev/sg-gov-mcp.
+- 62 offline tests and 18 live MCP smoke checks (18/18 on 2026-12-26; see [iteration 38](docs/ITERATION-38.md)). Repo moved to https://github.com/azg-dev/sg-gov-mcp.
 
 ## Run and test
 
