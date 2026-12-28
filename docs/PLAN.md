@@ -301,3 +301,12 @@ places and enrolment (67 registry entries, 25 tools). Offline: 62/62;
 smoke: 18/18 (OneMap live calls skipped). Next: add two non-duplicate official
 tabular datasets from another topic, check each once at limit=1 at least four
 seconds apart, and run each suite once without changing quota budgets.
+
+## Iteration 41 checkpoint
+
+Iteration 40 added SingStat key indicators on the elderly and residents aged
+65 and over by living arrangement and age group (69 registry entries, 25
+tools). Offline: 62/62; smoke: 18/18 (OneMap live calls skipped). Next: add
+two non-duplicate official tabular datasets from another topic, verify each
+once at limit=1 at least four seconds apart, and run each suite once without
+changing quota budgets.
