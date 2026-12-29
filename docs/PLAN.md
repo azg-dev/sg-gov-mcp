@@ -310,3 +310,11 @@ tools). Offline: 62/62; smoke: 18/18 (OneMap live calls skipped). Next: add
 two non-duplicate official tabular datasets from another topic, verify each
 once at limit=1 at least four seconds apart, and run each suite once without
 changing quota budgets.
+
+## Iteration 42 checkpoint
+
+Iteration 41 added SingStat key indicators on divorces and divorce rates
+(71 registry entries, 25 tools). Offline: 62/62; smoke: 18/18 (OneMap live
+calls skipped). Next: add two non-duplicate official tabular datasets from
+another topic, verify each once at limit=1 at least four seconds apart, and
+run each suite once without changing quota budgets.
