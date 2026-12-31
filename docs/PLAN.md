@@ -326,3 +326,12 @@ production series (73 registry entries, 25 tools). Offline: 62/62; smoke:
 18/18 (OneMap live calls skipped). Next: add two non-duplicate official
 tabular datasets from another topic, verify each once at limit=1 at least
 four seconds apart, and run each suite once without changing quota budgets.
+
+## Iteration 44 checkpoint
+
+Iteration 43 added STB hotel statistics, annual for 2016 to 2025 and the
+gazetted hotels table for 2013 to 2015 (75 registry entries, 25 tools).
+Offline: 62/62; smoke: 18/18 (OneMap live calls skipped). Next: add two
+non-duplicate official tabular datasets from another topic, verify each
+once at limit=1 at least four seconds apart, and run each suite once
+without changing quota budgets.
