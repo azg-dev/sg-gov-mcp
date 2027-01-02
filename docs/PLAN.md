@@ -343,3 +343,12 @@ students and teachers table (77 registry entries, 25 tools). Offline: 62/62;
 smoke: 18/18 (OneMap live calls skipped). Next: add two non-duplicate official
 tabular datasets from another topic, verify each once at limit=1 at least
 four seconds apart, and run each suite once without changing quota budgets.
+
+## Iteration 46 checkpoint
+
+Iteration 45 added SingStat household income tables: the Gini coefficient
+series for resident employed households and key indicators on household
+market income (79 registry entries, 25 tools). Offline: 62/62; smoke: 18/18
+(OneMap live calls skipped). Next: add two non-duplicate official tabular
+datasets from another topic, verify each once at limit=1 at least four
+seconds apart, and run each suite once without changing quota budgets.
